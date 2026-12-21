@@ -23,7 +23,10 @@ Bridging Aerospace Engineering, Artificial Intelligence and Industrial Operation
 
 - 🚀 Interested in AI Adoption, Digital Transformation, Automation and Operational Excellence
 
-- 🌍 Former Country Manager and Instructor in the airline industry
+- 🌍 Former Country Manager, BI Analyst and Instructor in the airline industry
+
+- <img width="87" height="33" alt="image" src="https://github.com/user-attachments/assets/992f0b1a-2d79-4e35-9795-7ba31478c50e" /> Former CATIA V5 Instructor
+
 
 - 📫 Contact: **mustafaankarali35@gmail.com**
 
