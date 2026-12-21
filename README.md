@@ -37,6 +37,7 @@ Bridging Aerospace Engineering, Artificial Intelligence and Industrial Operation
 - Artificial Intelligence & Generative AI
 - Microsoft Copilot & AI Agents
 - Industrial Digital Transformation
+- Quality
 - Process Automation
 - Machine Learning
 - Aerospace Engineering
